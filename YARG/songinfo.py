@@ -499,7 +499,13 @@ Songs: Dict[int, SongMeta] = {
     478: SongMeta("Oh My Darling, Clementine", "Percy Montross", "Children's Keys Pack 3", "yargdlc", None, 0, None, None, 1, 1, None, None, None, None),
     479: SongMeta("On Top of Old Smoky", "Miss Memory Shelton", "Children's Keys Pack 3", "yargdlc", None, 1, None, None, 1, 1, None, None, None, None),
     480: SongMeta("Rain, Rain, Go Away", "James Howell", "Children's Keys Pack 3", "yargdlc", None, 0, None, None, 0, 0, None, None, None, None),
-    481: SongMeta("Take Me Out to the Ball Game", "Jack Norworth and Albert Von Tilzer", "Children's Keys Pack 3", "yargdlc", None, 2, None, None, 1, 1, None, None, None, None)
+    481: SongMeta("Take Me Out to the Ball Game", "Jack Norworth and Albert Von Tilzer", "Children's Keys Pack 3", "yargdlc", None, 2, None, None, 1, 1, None, None, None, None),
+    482: SongMeta("God Rest Ye Merry, Gentlemen", "William Sandys", "Christmas Keys 3", "yargdlc", None, 2, None, None, 3, 3, None, None, None, None),
+    483: SongMeta("Hark! The Herald Angels Sing", "Charles Wesley", "Christmas Keys 3", "yargdlc", None, 1, None, None, 1, 1, None, None, None, None),
+    484: SongMeta("March of the Toy Soldiers", "Pyotr Ilyich Tchaikovsky", "Christmas Keys 3", "yargdlc", None, 4, None, None, 6, 6, None, None, None, None),
+    485: SongMeta("O Tannenbaum", "Ernst Anschütz", "Christmas Keys 3", "yargdlc", None, 1, None, None, 2, 2, None, None, None, None),
+    486: SongMeta("The Holly and the Ivy", "Mary Clayton", "Christmas Keys 3", "yargdlc", None, 1, None, None, 1, 1, None, None, None, None),
+    487: SongMeta("We Three Kings", "John Henry Hopkins Jr.", "Christmas Keys 3", "yargdlc", None, 0, None, None, 2, 2, None, None, None, None),
 
 
 }
